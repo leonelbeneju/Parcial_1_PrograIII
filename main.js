@@ -26,7 +26,7 @@ async function cargarSeries() {
         serieData.url,
         serieData.name,
         serieData.language,
-        serieData.generes,
+        serieData.genres,
         serieData.image
       );
       const serieEl = serie.createHtmlElement();
